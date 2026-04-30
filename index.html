@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Citas</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <header class="header" id="app-header" style="display:none">
+    <div class="header-inner">
+      <a href="#/" class="header-brand">&#128197; Sistema de Citas</a>
+      <nav class="header-nav" id="main-nav"></nav>
+      <div class="header-actions" id="header-actions"></div>
+    </div>
+  </header>
+  <main class="main-content" id="app-main"></main>
+  <div class="modal-overlay" id="modal-overlay" style="display:none">
+    <div class="modal-box" id="modal-box">
+      <div class="modal-header">
+        <h3 id="modal-title"></h3>
+        <button class="modal-close-btn" id="modal-close">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-footer" id="modal-footer"></div>
+    </div>
+  </div>
+  <div class="toast-container" id="toast-container"></div>
+  <div class="global-spinner" id="global-spinner" style="display:none">
+    <div class="spinner-ring"></div>
+  </div>
+  <script type="module" src="js/router.js"></script>
+</body>
+</html>
